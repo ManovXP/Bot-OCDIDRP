@@ -1,0 +1,27 @@
+{
+  "channels": {
+    "embed_channel": "1470451339287986388",
+    "submission_channel": "1447778986439610408",
+    "ferrari_channel": "1338470200852484148"
+  },
+  "roles": {
+    "command_user": "1452285764384587891",
+    "button_user": "1470942285750599895",
+    "ferrari_admin": "1196818966216188007",
+    "ferrari_mechanic": "1196818966203596878"
+  },
+  "mechanic_companies": [
+    "Tokoma Astra",
+    "Ferrari Variasi",
+    "Signature Automotive",
+    "Mestibis Motors",
+    "TransUltraRacing"
+  ],
+  "vehicle_exempts": [
+    "BVE III",
+    "BVE II",
+    "BVE I",
+    "RIVE",
+    "TVE"
+  ]
+}
